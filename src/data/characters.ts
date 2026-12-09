@@ -374,6 +374,7 @@ export const characters: MFFCharacter[] = [
         { id: '2', name: 'Inhumans: Attilan Rising' },
         { id: '3', name: 'Marvels X' },
         { id: '4', name: 'Fallen Soul', changedSide: 'Villain' },
+        { id: '5', name: 'War of Kings' },
     ]
   },
   {
@@ -2022,6 +2023,7 @@ export const characters: MFFCharacter[] = [
     uniforms: [
         { id: '' , name: 'War of Kings' },
         { id: '1', name: 'All-New, All-Different' },
+        { id: '2', name: 'Deadly Hands' },
     ]
   },
   {
