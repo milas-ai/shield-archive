@@ -915,6 +915,7 @@ export const characters: MFFCharacter[] = [
         { id: '' , name: 'Modern' },
         { id: '1', name: '3099' },
         { id: '2', name: 'God Emperor' },
+        { id: '3', name: 'Marvel Studios Avengers: Doomsday' },
     ]
   },
   {
@@ -2456,10 +2457,11 @@ export const characters: MFFCharacter[] = [
     baseSpecies: 'Human',
     baseGender: 'Male',
     baseTags: ['Leadership', 'Strong'],
-    maxTier: 3,
+    maxTier: 4,
     transcendent: true,
     uniforms: [
         { id: '' , name: 'Black Panther: Wakanda Forever' },
+        { id: '1', name: 'Marvel Studios Avengers: Doomsday' },
     ]
   },
   {
@@ -3432,6 +3434,7 @@ export const characters: MFFCharacter[] = [
         { id: '' , name: 'Modern' },
         { id: '1', name: 'Marvel Studios Shang-Chi' },
         { id: '2', name: 'Marvel Animations Marvel Zombies' },
+        { id: '3', name: 'Marvel Studios Avengers: Doomsday' },
     ]
   },
   {
@@ -4010,6 +4013,7 @@ export const characters: MFFCharacter[] = [
         { id: '7', name: 'Herald of Thunder', changedTags: ['Shock', 'Leaderhip', 'Power Cosmic'] },
         { id: '8', name: 'Marvel Studios Thor: Love and Thunder' },
         { id: '9', name: 'All-Father Reborn' },
+        { id: '10', name: 'Marvel Studios Avengers: Doomsday' },
     ]
   },
   {
