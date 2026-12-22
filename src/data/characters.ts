@@ -583,6 +583,7 @@ export const characters: MFFCharacter[] = [
         { id: '13', name: 'Back to Basics' },
         { id: '14', name: 'What If... Zombies?!', changedSide: 'Villain', changedTags: ['Leadership', 'Command', 'Zombie'] },
         { id: '15', name: 'Galactic Talon' },
+        { id: '16', name: 'Marvel Studios Avengers: Doomsday' },
     ]
   },
   {
@@ -4102,6 +4103,7 @@ export const characters: MFFCharacter[] = [
     maxTier: 3,
     uniforms: [
         { id: '' , name: 'Marvel Studios Thunderbolts*' },
+        { id: '1', name: 'Marvel Studios Avengers: Doomsday' },
     ]
   },
   {
