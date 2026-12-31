@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Calculator, Calendar, Gem, AlertCircle, RotateCcw } from 'lucide-react';
+import { estimateCrystals, type CrystalEstimationResult } from '../utils/crystalCalculator';
 
 interface CrystalEstimationResult {
   days: number;
@@ -62,8 +63,17 @@ export const CrystalCalculatorPage = () => {
 
   const handleCalculate = (e: React.FormEvent) => {
     e.preventDefault();
-    setError('Estimator logic not implemented yet.');
-    setResult(null);
+    const { result: nextResult, error: nextError } = estimateCrystals({
+      targetDateStr: form.targetDateStr,
+      currentCrystals: Number(form.currentCrystals) || 0,
+      timelineReward: Number(form.timelineReward) || 0,
+      teamBattleReward: Number(form.teamBattleReward) || 0,
+      otherworldlyReward: Number(form.otherworldlyReward) || 0,
+      currentCheckinDay: Number(form.currentCheckinDay) || 1,
+    });
+
+    setError(nextError ?? null);
+    setResult(nextResult ?? null);
   };
 
   const handleReset = () => {
