@@ -3,6 +3,7 @@ import { Header } from './components/Header';
 import { Footer } from './components/Footer';
 import { RosterPage } from './pages/Roster';
 import { AllianceBattlePage } from './pages/AllianceBattle';
+import { CrystalCalculatorPage } from './pages/CrystalCalculator';
 
 function AppLayout() {
   const location = useLocation();
@@ -16,6 +17,7 @@ function AppLayout() {
         <Routes>
           <Route path="/" element={<RosterPage />} />
           <Route path="/ab-guide" element={<AllianceBattlePage />} />
+          <Route path="/crystal-calculator" element={<CrystalCalculatorPage />} />
         </Routes>
         
         {!isRoster && (

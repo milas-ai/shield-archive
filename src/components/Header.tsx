@@ -49,6 +49,17 @@ export const Header = () => {
         >
           Alliance Battle
         </Link>
+
+        <Link
+          to="/crystal-calculator"
+          className={`px-3 py-2 rounded text-[0.7rem] md:text-xs whitespace-nowrap font-bold uppercase tracking-widest transition-all ${
+            isActive('/crystal-calculator')
+              ? 'text-slate-100 bg-slate-900/50' 
+              : 'text-slate-500 hover:text-slate-300'
+          }`}
+        >
+          Crystal Calculator
+        </Link>
       </nav>
 
       <div className="flex-1" />
