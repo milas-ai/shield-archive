@@ -2,19 +2,6 @@ import { useState } from 'react';
 import { Calculator, Calendar, Gem, AlertCircle, RotateCcw } from 'lucide-react';
 import { estimateCrystals, type CrystalEstimationResult } from '../utils/crystalCalculator';
 
-interface CrystalEstimationResult {
-  days: number;
-  dailyBaseTotal: number;
-  thursdayExtraTotal: number;
-  timelineTotal: number;
-  zombieTotal: number;
-  teamBattleTotal: number;
-  otherworldlyTotal: number;
-  monthlyCheckinTotal: number;
-  totalGained: number;
-  finalCrystalCount: number;
-}
-
 const INITIAL_FORM = {
   targetDateStr: '',
   currentCrystals: '0',
