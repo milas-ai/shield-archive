@@ -23,7 +23,7 @@ const InfoTooltip = ({ text }: { text: string }) => (
       size={13}
       className="text-slate-500 hover:text-cyan-400 transition-colors cursor-help"
     />
-    <span className="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-128 rounded-lg bg-slate-900 border border-slate-700 px-3 py-2 text-[11px] font-medium normal-case tracking-normal text-slate-200 shadow-xl opacity-0 scale-95 group-hover:opacity-100 group-hover:scale-100 transition-all z-20">
+    <span className="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-58 rounded-lg bg-slate-900 border border-slate-700 px-3 py-2 text-[11px] font-medium normal-case tracking-normal text-slate-200 shadow-xl opacity-0 scale-95 group-hover:opacity-100 group-hover:scale-100 transition-all z-20">
       {text}
     </span>
   </span>
@@ -144,6 +144,7 @@ export const CrystalCalculatorPage = () => {
               max={28}
               value={form.currentCheckinDay}
               onChange={(v) => updateField('currentCheckinDay', v)}
+              tooltip="Your current day on the 28-day monthly check-in board."
             />
           </div>
 
@@ -152,11 +153,13 @@ export const CrystalCalculatorPage = () => {
               label="Timeline Battle (Weekly)"
               value={form.timelineReward}
               onChange={(v) => updateField('timelineReward', v)}
+              tooltip="Crystals earned every Thursday based on your Timeline Battle rank."
             />
             <NumberField
               label="Team Battle Arena (Biweekly)"
               value={form.teamBattleReward}
               onChange={(v) => updateField('teamBattleReward', v)}
+              tooltip="Crystals earned every two weeks on Thursday based on your Team Battle Arena rank."
             />
           </div>
 
@@ -164,6 +167,7 @@ export const CrystalCalculatorPage = () => {
             label="Otherworldly Battle (Every 56 days)"
             value={form.otherworldlyReward}
             onChange={(v) => updateField('otherworldlyReward', v)}
+            tooltip="Seasonal crystals earned every 56 days based on your Otherworldly Battle rank."
           />
 
           {error && (
