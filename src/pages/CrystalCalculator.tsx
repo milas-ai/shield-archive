@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Calculator, Calendar, Gem, AlertCircle, RotateCcw } from 'lucide-react';
+import { Calculator, Calendar, Gem, AlertCircle, RotateCcw, Info } from 'lucide-react';
 import { estimateCrystals, type CrystalEstimationResult } from '../utils/crystalCalculator';
 
 const INITIAL_FORM = {
@@ -16,6 +16,18 @@ const INPUT_CLASS =
 
 const LABEL_CLASS =
   'text-[10px] font-black text-slate-400 uppercase tracking-widest';
+
+const InfoTooltip = ({ text }: { text: string }) => (
+  <span className="relative group inline-flex items-center">
+    <Info
+      size={13}
+      className="text-slate-500 hover:text-cyan-400 transition-colors cursor-help"
+    />
+    <span className="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-128 rounded-lg bg-slate-900 border border-slate-700 px-3 py-2 text-[11px] font-medium normal-case tracking-normal text-slate-200 shadow-xl opacity-0 scale-95 group-hover:opacity-100 group-hover:scale-100 transition-all z-20">
+      {text}
+    </span>
+  </span>
+);
 
 interface NumberFieldProps {
   label: string;
