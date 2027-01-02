@@ -15,7 +15,7 @@ const INPUT_CLASS =
   'bg-black/40 border border-slate-700 rounded-lg px-4 py-2.5 text-sm text-white focus:border-cyan-500 outline-none transition-all';
 
 const LABEL_CLASS =
-  'text-[10px] font-black text-slate-400 uppercase tracking-widest';
+  'text-[10px] font-black text-slate-400 uppercase tracking-widest flex items-center gap-1.5';
 
 const InfoTooltip = ({ text }: { text: string }) => (
   <span className="relative group inline-flex items-center">
@@ -35,11 +35,15 @@ interface NumberFieldProps {
   onChange: (value: string) => void;
   min?: number;
   max?: number;
+  tooltip?: string;
 }
 
-const NumberField = ({ label, value, onChange, min = 0, max }: NumberFieldProps) => (
+const NumberField = ({ label, value, onChange, min = 0, max, tooltip }: NumberFieldProps) => (
   <div className="flex flex-col gap-1.5">
-    <label className={LABEL_CLASS}>{label}</label>
+    <label className={LABEL_CLASS}>
+      {label}
+      {tooltip && <InfoTooltip text={tooltip} />}
+    </label>
     <input
       type="number"
       min={min}
