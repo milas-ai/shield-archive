@@ -99,7 +99,7 @@ export const CrystalCalculatorPage = () => {
 
   return (
     <main className="p-6 no-scrollbar bg-slate-950">
-      <header className="max-w-5xl mx-auto mb-10 border-b border-slate-800 pb-6">
+      <header className="max-w-6xl mx-auto mb-10 border-b border-slate-800 pb-6">
         <h1 className="text-3xl font-black text-cyan-500 tracking-tighter uppercase italic">
           Crystal Calculator
         </h1>
@@ -110,7 +110,7 @@ export const CrystalCalculatorPage = () => {
         </div>
       </header>
 
-      <div className="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-6 pb-24">
+      <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-6 pb-24">
         <form
           onSubmit={handleCalculate}
           className="bg-slate-900/40 border border-slate-800 rounded-xl p-6 flex flex-col gap-5"
